@@ -1,0 +1,69 @@
+body{
+  font-family: "Trebuchet MS", sans-serif;
+  color: black; 
+  background: linear-gradient(rgb(226, 243, 46), white, #38abe5); /*135deg*/
+  backdrop-filter: blur(10px);
+  min-height: 100vh;
+  margin: 0;
+}
+
+#main-hedding{
+  text-align: center;
+  margin-top: 40px;      
+  margin-bottom: 40px; 
+  font-size: 40px;  
+  font-weight: bold;
+}
+
+.grid-container{
+  display: grid;
+  grid-template-columns: 200px 150px 100px;
+  column-gap: 20px;
+  row-gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+  align-items: center;
+}
+
+#todo-input, #todo-date{
+  font-size: 15px;
+  padding: 10px 5px;
+  color: white;                
+  background-color: #222;    
+  border: 1px solid #555; 
+  border-radius: 10px;
+}
+
+#todo-date::-webkit-calendar-picker-indicator {
+    filter: invert(1); /* makes the icon white */
+}
+
+
+#todo-input::placeholder {
+    color: white; 
+    opacity: 1;   
+}
+
+.btn-delete{
+  background-color: rgb(177, 37, 37);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 15px 0px;
+  cursor: pointer;
+}
+
+.btn-add{
+  background-color: rgb(50, 176, 25);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 15px 0px;
+  cursor: pointer;
+}
+
+
+
+
+
+
